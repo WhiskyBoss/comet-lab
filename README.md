@@ -1,6 +1,6 @@
 # 彗星實驗室 Comet Lab
 
-線上版：https://kavalan-whisky.github.io/comet-lab/
+線上版：https://whiskyboss.github.io/comet-lab/
 
 單一檔案（`index.html`，無外部相依）的互動教學網站，繁體中文介面。
 
